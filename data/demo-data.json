@@ -1,0 +1,394 @@
+{
+  "medicines": [
+    {
+      "id": 1,
+      "name": "Paracetamol",
+      "brandName": "Napa One",
+      "genericName": "Paracetamol",
+      "manufacturer": "Beximco Pharmaceuticals Ltd",
+      "dosageForm": "Tablet",
+      "strength": "1000mg",
+      "indication": "জ্বর, সাধারণ সর্দি-কাশি, ইনফ্লুয়েঞ্জা, মাথাব্যথা, দাঁতের ব্যথা, কানের ব্যথা, শরীরের ব্যথা, মায়ালজিয়া, নিউরালজিয়া, ডিসমেনোরিয়া, স্প্রেইন, কোলিক ব্যথা, পিঠের ব্যথা, অপারেশন পরবর্তী ব্যথা, প্রসব পরবর্তী ব্যথা, প্রদাহজনিত ব্যথা এবং শিশুদের টিকাদান পরবর্তী ব্যথার চিকিৎসায় ব্যবহৃত হয়।",
+      "drugClass": "Non-Opioid Analgesics",
+      "price": "2.25",
+      "image": "/medicines/napa-one.jpg",
+      "description": "Napa One is indicated for fever, common cold and influenza, headache, toothache, earache, bodyache, myalgia, neuralgia, dysmenorrhoea, sprains, colic pain, back pain, post-operative pain, postpartum pain, inflammatory pain and post vaccination pain in children.",
+      "pharmacology": "Paracetamol exhibits analgesic action by peripheral blockage of pain impulse generation. It produces antipyresis by inhibiting the hypothalamic heat-regulating centre. Its weak anti-inflammatory activity is related to inhibition of prostaglandin synthesis in the CNS.",
+      "dosage": "Adult: 1-2 tablets every 4 to 6 hours up to a maximum of 4 gm (8 tablets) daily. Children (6-12 years): ½ to 1 tablet 3 to 4 times daily.",
+      "contraindications": "Known hypersensitivity to Paracetamol",
+      "interactions": "Patients who have taken barbiturates, tricyclic antidepressants and alcohol may show diminished ability to metabolise large doses of Napa One."
+    },
+    {
+      "id": 2,
+      "name": "Omeprazole",
+      "brandName": "Omez",
+      "genericName": "Omeprazole",
+      "manufacturer": "Dr. Reddy's Laboratories Ltd",
+      "dosageForm": "Capsule",
+      "strength": "20mg",
+      "indication": "গ্যাস্ট্রোইসোফেজিয়াল রিফ্লাক্স ডিজিজ (GERD), পেপটিক আলসার ডিজিজ এবং জোলিংগার-এলিসন সিনড্রোমের চিকিৎসা",
+      "drugClass": "Proton Pump Inhibitor",
+      "price": "8.75",
+      "image": "/medicines/omez.jpg",
+      "description": "Omeprazole is a proton pump inhibitor that works by blocking the enzyme in the stomach wall that produces acid.",
+      "pharmacology": "Omeprazole irreversibly blocks the H+/K+ ATPase enzyme system (proton pump) in the gastric parietal cell, thereby inhibiting gastric acid secretion.",
+      "dosage": "Adults: 20-40mg once daily before meals. Children: 10-20mg once daily.",
+      "contraindications": "Hypersensitivity to omeprazole or other PPIs, severe liver impairment",
+      "interactions": "Clopidogrel (decreased effectiveness), warfarin (increased bleeding risk)"
+    },
+    {
+      "id": 3,
+      "name": "Metformin",
+      "brandName": "Glucophage",
+      "genericName": "Metformin HCl",
+      "manufacturer": "Square Pharmaceuticals Ltd",
+      "dosageForm": "Tablet",
+      "strength": "500mg",
+      "indication": "টাইপ 2 ডায়াবেটিস মেলিটাসের চিকিৎসা এবং নিয়ন্ত্রণ",
+      "drugClass": "Biguanide",
+      "price": "3.25",
+      "image": "/medicines/glucophage.jpg",
+      "description": "Metformin helps control blood sugar levels in people with type 2 diabetes by decreasing glucose production in the liver and improving insulin sensitivity.",
+      "pharmacology": "Metformin decreases hepatic glucose production, decreases intestinal absorption of glucose, and improves insulin sensitivity by increasing peripheral glucose uptake and utilization.",
+      "dosage": "Adults: 500mg twice daily with meals, may increase to 1000mg twice daily. Children: 10-16 years, 500mg twice daily.",
+      "contraindications": "Severe renal impairment, severe hepatic impairment, acute or chronic metabolic acidosis",
+      "interactions": "Alcohol (increased risk of lactic acidosis), iodinated contrast agents (temporary discontinuation recommended)"
+    },
+    {
+      "id": 4,
+      "name": "Amlodipine",
+      "brandName": "Amlo",
+      "genericName": "Amlodipine Besylate",
+      "manufacturer": "Incepta Pharmaceuticals Ltd",
+      "dosageForm": "Tablet",
+      "strength": "5mg",
+      "indication": "উচ্চ রক্তচাপ এবং অ্যাঞ্জিনা পেক্টোরিসের চিকিৎসা",
+      "drugClass": "Calcium Channel Blocker",
+      "price": "4.50",
+      "image": "/medicines/amlo.jpg",
+      "description": "Amlodipine relaxes blood vessels and improves blood flow, making it easier for the heart to pump blood.",
+      "pharmacology": "Amlodipine is a dihydropyridine calcium channel blocker that inhibits the transmembrane influx of calcium ions into vascular smooth muscle and cardiac muscle.",
+      "dosage": "Adults: 5mg once daily, may increase to 10mg once daily. Children: Not recommended under 6 years.",
+      "contraindications": "Hypersensitivity to amlodipine, severe hypotension, cardiogenic shock",
+      "interactions": "Simvastatin (increased risk of myopathy), grapefruit juice (may increase amlodipine levels)"
+    },
+    {
+      "id": 5,
+      "name": "Atorvastatin",
+      "brandName": "Atorva",
+      "genericName": "Atorvastatin Calcium",
+      "manufacturer": "Healthcare Pharmaceuticals Ltd",
+      "dosageForm": "Tablet",
+      "strength": "20mg",
+      "indication": "উচ্চ কোলেস্টেরল এবং হৃদরোগের ঝুঁকি কমাতে",
+      "drugClass": "Statin",
+      "price": "12.00",
+      "image": "/medicines/atorva.jpg",
+      "description": "Atorvastatin lowers cholesterol and reduces the risk of heart disease by blocking the production of cholesterol in the liver.",
+      "pharmacology": "Atorvastatin is a selective, competitive inhibitor of HMG-CoA reductase, the enzyme that catalyzes the conversion of HMG-CoA to mevalonate.",
+      "dosage": "Adults: 10-80mg once daily, preferably in the evening. Children: 10-17 years, 10-20mg once daily.",
+      "contraindications": "Active liver disease, unexplained persistent elevations in serum transaminases, pregnancy, lactation",
+      "interactions": "Warfarin (increased bleeding risk), grapefruit juice (increased atorvastatin levels), cyclosporine (increased risk of myopathy)"
+    },
+    {
+      "id": 6,
+      "name": "Losartan",
+      "brandName": "Losac",
+      "genericName": "Losartan Potassium",
+      "manufacturer": "Sun Pharmaceutical Bangladesh Ltd",
+      "dosageForm": "Tablet",
+      "strength": "50mg",
+      "indication": "উচ্চ রক্তচাপ এবং ডায়াবেটিক নেফ্রোপ্যাথির চিকিৎসা",
+      "drugClass": "Angiotensin II Receptor Blocker",
+      "price": "6.50",
+      "image": "/medicines/losac.jpg",
+      "description": "Losartan is used to treat high blood pressure and to help protect the kidneys from damage due to diabetes.",
+      "pharmacology": "Losartan and its active metabolite block the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT1 receptor.",
+      "dosage": "Adults: 50mg once daily, may increase to 100mg once daily. Children: 6-17 years, 0.7mg/kg once daily.",
+      "contraindications": "Hypersensitivity to losartan, pregnancy (second and third trimesters)",
+      "interactions": "Potassium supplements (risk of hyperkalemia), NSAIDs (decreased antihypertensive effect)"
+    },
+    {
+      "id": 7,
+      "name": "Azithromycin",
+      "brandName": "Azith",
+      "genericName": "Azithromycin Dihydrate",
+      "manufacturer": "Beximco Pharmaceuticals Ltd",
+      "dosageForm": "Tablet",
+      "strength": "500mg",
+      "indication": "ব্যাকটেরিয়াল ইনফেকশনের চিকিৎসা যেমন শ্বাসতন্ত্রের সংক্রমণ, ত্বকের সংক্রমণ",
+      "drugClass": "Macrolide Antibiotic",
+      "price": "45.00",
+      "image": "/medicines/azith.jpg",
+      "description": "Azithromycin is used to treat many different types of infections caused by bacteria, such as respiratory infections, skin infections, and sexually transmitted diseases.",
+      "pharmacology": "Azithromycin binds to the 50S subunit of the bacterial ribosome, thereby inhibiting RNA-dependent protein synthesis in susceptible organisms.",
+      "dosage": "Adults: 500mg on day 1, then 250mg daily for days 2-5. Children: 10mg/kg on day 1, then 5mg/kg daily for days 2-5.",
+      "contraindications": "Hypersensitivity to azithromycin, erythromycin, or any macrolide antibiotic",
+      "interactions": "Warfarin (increased bleeding risk), antacids (decreased absorption), digoxin (increased digoxin levels)"
+    },
+    {
+      "id": 8,
+      "name": "Ciprofloxacin",
+      "brandName": "Cipro",
+      "genericName": "Ciprofloxacin HCl",
+      "manufacturer": "Square Pharmaceuticals Ltd",
+      "dosageForm": "Tablet",
+      "strength": "500mg",
+      "indication": "ব্যাকটেরিয়াল ইনফেকশনের চিকিৎসা যেমন ইউটিআই, শ্বাসতন্ত্রের সংক্রমণ",
+      "drugClass": "Fluoroquinolone Antibiotic",
+      "price": "35.00",
+      "image": "/medicines/cipro.jpg",
+      "description": "Ciprofloxacin is used to treat bacterial infections including urinary tract infections, respiratory infections, and skin infections.",
+      "pharmacology": "Ciprofloxacin inhibits DNA gyrase and topoisomerase IV, enzymes required for bacterial DNA replication, transcription, and repair.",
+      "dosage": "Adults: 250-750mg twice daily depending on infection. Children: Not recommended under 18 years for most infections.",
+      "contraindications": "Hypersensitivity to ciprofloxacin or other quinolones, pregnancy, lactation",
+      "interactions": "Theophylline (increased theophylline levels), warfarin (increased bleeding risk), antacids (decreased absorption)"
+    },
+    {
+      "id": 9,
+      "name": "Pantoprazole",
+      "brandName": "Pantocid",
+      "genericName": "Pantoprazole Sodium",
+      "manufacturer": "Sun Pharmaceutical Bangladesh Ltd",
+      "dosageForm": "Tablet",
+      "strength": "40mg",
+      "indication": "গ্যাস্ট্রোইসোফেজিয়াল রিফ্লাক্স ডিজিজ এবং পেপটিক আলসারের চিকিৎসা",
+      "drugClass": "Proton Pump Inhibitor",
+      "price": "12.50",
+      "image": "/medicines/pantocid.jpg",
+      "description": "Pantoprazole is used to treat gastroesophageal reflux disease (GERD) and other conditions involving excess stomach acid.",
+      "pharmacology": "Pantoprazole is a proton pump inhibitor that suppresses gastric acid secretion by specific inhibition of the H+/K+-ATPase enzyme system.",
+      "dosage": "Adults: 40mg once daily before breakfast. Children: Not recommended under 5 years.",
+      "contraindications": "Hypersensitivity to pantoprazole or other PPIs",
+      "interactions": "Warfarin (increased bleeding risk), atazanavir (decreased atazanavir levels)"
+    },
+    {
+      "id": 10,
+      "name": "Montelukast",
+      "brandName": "Montek",
+      "genericName": "Montelukast Sodium",
+      "manufacturer": "Sun Pharmaceutical Bangladesh Ltd",
+      "dosageForm": "Tablet",
+      "strength": "10mg",
+      "indication": "অ্যাজমা এবং অ্যালার্জিক রাইনাইটিসের চিকিৎসা",
+      "drugClass": "Leukotriene Receptor Antagonist",
+      "price": "25.00",
+      "image": "/medicines/montek.jpg",
+      "description": "Montelukast is used to prevent asthma attacks and to treat symptoms of seasonal allergies.",
+      "pharmacology": "Montelukast is a selective and orally active leukotriene receptor antagonist that blocks the action of leukotriene D4 on the CysLT1 receptor.",
+      "dosage": "Adults: 10mg once daily in the evening. Children: 6-14 years, 5mg once daily; 2-5 years, 4mg once daily.",
+      "contraindications": "Hypersensitivity to montelukast",
+      "interactions": "Phenobarbital (decreased montelukast levels), rifampin (decreased montelukast levels)"
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "দাম কমলো ৩৩টি অতিপ্রয়োজনীয় ওষুধের",
+      "category": "Medicine Price",
+      "date": "2024-01-15",
+      "summary": "সরকার ৩৩টি অতিপ্রয়োজনীয় ওষুধের দাম কমিয়েছে।",
+      "content": "স্বাস্থ্য মন্ত্রণালয় থেকে জানানো হয়েছে যে, জনগণের স্বার্থে ৩৩টি অতিপ্রয়োজনীয় ওষুধের দাম কমিয়ে আনা হয়েছে।",
+      "image": "/news/medicine-price.jpg",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "সেপ্টেম্বরের মধ্যে হার্টের রিংয়ের দাম কমাবে ঔষধ প্রশাসন",
+      "category": "Medical Devices",
+      "date": "2024-01-14",
+      "summary": "ঔষধ প্রশাসন হার্টের রিংয়ের দাম কমাতে প্রস্তুতি নিচ্ছে।",
+      "content": "ঔষধ প্রশাসনের মহাপরিচালক জানিয়েছেন যে, সেপ্টেম্বরের মধ্যে হার্টের রিংয়ের দাম কমানো হবে।",
+      "image": "/news/heart-ring.jpg",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "টাইপ ১ ডায়াবেটিসে ঐতিহাসিক অগ্রগতি: এক ডোজেই ইনসুলিনমুক্ত জীবন",
+      "category": "Medical Breakthrough",
+      "date": "2024-01-13",
+      "summary": "টাইপ ১ ডায়াবেটিসের চিকিৎসায় নতুন অগ্রগতি।",
+      "content": "গবেষকরা টাইপ ১ ডায়াবেটিসের চিকিৎসায় নতুন পদ্ধতি আবিষ্কার করেছেন যা এক ডোজেই ইনসুলিনের প্রয়োজনীয়তা কমাতে পারে।",
+      "image": "/news/diabetes-breakthrough.jpg",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "জিমে কেন হার্ট অ্যাটাক হয়",
+      "category": "Health Awareness",
+      "date": "2024-01-12",
+      "summary": "জিমে হার্ট অ্যাটাকের কারণ এবং প্রতিরোধের উপায়।",
+      "content": "বিশেষজ্ঞরা জিমে হার্ট অ্যাটাকের সম্ভাব্য কারণ এবং এর থেকে বাঁচার উপায় নিয়ে আলোচনা করেছেন।",
+      "image": "/news/gym-heart-attack.jpg",
+      "featured": false
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "company": "Healthcare Pharmaceuticals Ltd",
+      "position": "Officer, R&D",
+      "deadline": "2025-09-25",
+      "location": "Dhaka",
+      "experience": "2-3 years",
+      "education": "B.Sc in Pharmacy/Chemistry",
+      "description": "We are looking for a Research & Development Officer to join our team.",
+      "requirements": [
+        "B.Sc in Pharmacy or Chemistry",
+        "2-3 years experience",
+        "Good analytical skills"
+      ],
+      "salary": "Competitive",
+      "type": "Full-time"
+    },
+    {
+      "id": 2,
+      "company": "Beacon Pharmaceuticals PLC",
+      "position": "Senior Medical Information Officer / Territory Manager",
+      "deadline": "2025-09-26",
+      "location": "Chittagong",
+      "experience": "3-5 years",
+      "education": "B.Sc in Pharmacy",
+      "description": "Senior position for medical information and territory management.",
+      "requirements": [
+        "B.Sc in Pharmacy",
+        "3-5 years experience",
+        "Strong communication skills"
+      ],
+      "salary": "Attractive",
+      "type": "Full-time"
+    },
+    {
+      "id": 3,
+      "company": "One Pharma Ltd",
+      "position": "Executive, Warehouse",
+      "deadline": "2025-10-18",
+      "location": "Dhaka",
+      "experience": "1-2 years",
+      "education": "B.Sc in Pharmacy",
+      "description": "Warehouse executive position in pharmaceutical company.",
+      "requirements": [
+        "B.Sc in Pharmacy",
+        "1-2 years experience",
+        "Computer literacy"
+      ],
+      "salary": "As per company policy",
+      "type": "Full-time"
+    },
+    {
+      "id": 4,
+      "company": "Ibn Sina Pharmaceuticals Ltd",
+      "position": "Officer, Mechanical Engineering (API Plant)",
+      "deadline": "2025-09-25",
+      "location": "Savar",
+      "experience": "2-4 years",
+      "education": "B.Sc in Mechanical Engineering",
+      "description": "Mechanical engineering position in API plant.",
+      "requirements": [
+        "B.Sc in Mechanical Engineering",
+        "2-4 years experience",
+        "Plant maintenance knowledge"
+      ],
+      "salary": "Competitive",
+      "type": "Full-time"
+    }
+  ],
+  "healthDays": [
+    {
+      "id": 1,
+      "name": "World Alzheimer's Day",
+      "date": "September 21",
+      "description": "Raising awareness about Alzheimer's disease and dementia."
+    },
+    {
+      "id": 2,
+      "name": "World Pharmacist Day",
+      "date": "September 25",
+      "description": "Celebrating the role of pharmacists in healthcare."
+    },
+    {
+      "id": 3,
+      "name": "World Contraception Day",
+      "date": "September 26",
+      "description": "Promoting awareness about contraception and family planning."
+    },
+    {
+      "id": 4,
+      "name": "World Rabies Day",
+      "date": "September 28",
+      "description": "Raising awareness about rabies prevention and treatment."
+    },
+    {
+      "id": 5,
+      "name": "World Heart Day",
+      "date": "September 29",
+      "description": "Promoting cardiovascular health awareness."
+    },
+    {
+      "id": 6,
+      "name": "Breast Cancer Awareness Month",
+      "date": "October 1-31",
+      "description": "Month-long campaign for breast cancer awareness."
+    },
+    {
+      "id": 7,
+      "name": "World Mental Health Day",
+      "date": "October 10",
+      "description": "Raising awareness about mental health issues."
+    },
+    {
+      "id": 8,
+      "name": "World Arthritis Day",
+      "date": "October 12",
+      "description": "Raising awareness about arthritis and rheumatic diseases."
+    }
+  ],
+  "videos": [
+    {
+      "id": 1,
+      "title": "৭৩৯ ওষুধের দাম নির্ধারণ করবে সরকার!",
+      "thumbnail": "/videos/medicine-price.jpg",
+      "duration": "3:45",
+      "views": "125K",
+      "uploadDate": "2024-01-10"
+    },
+    {
+      "id": 2,
+      "title": "জীবন রক্ষাকারী ১৭ কোটি টাকার ওষুধ বিনামূল্যে আনলেন ইন্টার্ন চিকিৎসক",
+      "thumbnail": "/videos/free-medicine.jpg",
+      "duration": "4:20",
+      "views": "89K",
+      "uploadDate": "2024-01-08"
+    }
+  ],
+  "categories": {
+    "medicine": [
+      "Generics (Allopathic)",
+      "Generics (Herbal)",
+      "Brand Names (Allopathic)",
+      "Brand Names (Herbal)",
+      "Pharmaceuticals",
+      "Dosage Forms"
+    ],
+    "indications": [
+      "Pain Relief",
+      "Fever",
+      "Diabetes",
+      "Hypertension",
+      "Infection",
+      "Heart Disease",
+      "Gastrointestinal",
+      "Respiratory"
+    ],
+    "drugClasses": [
+      "Analgesic",
+      "Antibiotic",
+      "Antihypertensive",
+      "Antidiabetic",
+      "Proton Pump Inhibitor",
+      "Statin",
+      "Calcium Channel Blocker",
+      "Biguanide"
+    ]
+  }
+}
